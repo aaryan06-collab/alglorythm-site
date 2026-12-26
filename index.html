@@ -1,0 +1,36 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AlGlorythm — a tech community around algorithms, AI and machine learning. Learn, build, and grow together." />
+    <meta name="theme-color" content="#D8CDEE" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <title>AlGlorythm — Algorithms, AI &amp; Machine Learning Community</title>
+    <style>
+      #boot-loader { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; background: #221733; color: #EFEAF8; font-family: 'Space Grotesk', Arial, sans-serif; }
+      #boot-loader .boot-inner { width: min(90vw, 520px); text-align: center; }
+      #boot-loader .boot-mark { font-family: 'Archivo Black', Impact, sans-serif; font-size: clamp(2.4rem, 8vw, 5rem); line-height: 1; text-transform: uppercase; letter-spacing: -0.04em; }
+      #boot-loader .boot-mark span { color: #D96C4F; }
+      #boot-loader .boot-bar { height: 14px; border: 3px solid #EFEAF8; margin: 28px auto 14px; overflow: hidden; }
+      #boot-loader .boot-bar span { display: block; height: 100%; width: 35%; background: #D96C4F; animation: boot-slide 0.9s ease-in-out infinite; }
+      #boot-loader .boot-note { font-family: 'Space Mono', monospace; font-size: 0.72rem; letter-spacing: 0.16em; color: #D8CDEE; }
+      @keyframes boot-slide { from { transform: translateX(-110%); } to { transform: translateX(310%); } }
+    </style>
+  </head>
+  <body>
+    <div id="boot-loader" aria-hidden="true">
+      <div class="boot-inner">
+        <div class="boot-mark">Al<span>Glorythm</span></div>
+        <div class="boot-bar"><span></span></div>
+        <p class="boot-note">LOADING THE COMMUNITY...</p>
+      </div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+
